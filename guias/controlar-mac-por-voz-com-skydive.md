@@ -31,7 +31,7 @@ Abra meu app de e-mail e leia só as mensagens não lidas das últimas 24 horas.
 ### Encontrar outro horário para uma reunião
 
 ```text
-Abra meu calendário desta semana e localize a reunião com [NOME]. Procure duas janelas livres de 30 minutos entre amanhã e sexta-feira, das 14h às 17h. Mostre as opções e aguarde minha confirmação antes de alterar ou enviar o convite.
+Localize a reunião com [NOME]. Procure duas janelas livres de 30 minutos nos próximos cinco dias úteis, das 14h às 17h. Mostre as opções e aguarde minha confirmação antes de alterar ou enviar o convite.
 ```
 
 ### Propor uma organização para Downloads
