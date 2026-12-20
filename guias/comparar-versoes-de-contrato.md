@@ -6,13 +6,35 @@ Um preço menor pode vir acompanhado de mudanças no pagamento, no prazo ou nas 
 
 Neste exemplo fictício, a proposta v1 custa R$ 4.800, com entrada de 50%, prazo de 15 dias úteis, garantia contratual de 12 meses para defeitos de execução e multa de 10% após o início. A v2 custa R$ 4.500, eleva a entrada a 60%, muda o prazo para 30 dias corridos, remove a garantia escrita e altera a multa para 30% em caso de desistência.
 
-| Item | Antes, v1 | Depois, v2 | Ponto para conferir |
-| --- | --- | --- | --- |
-| Total e entrada | R$ 4.800; entrada de R$ 2.400 | R$ 4.500; entrada de R$ 2.700 | O total cai R$ 300, mas a entrada sobe R$ 300. |
-| Prazo | 15 dias úteis | 30 dias corridos | A diferença real depende da data inicial, fins de semana e feriados locais. |
-| Garantia | 12 meses para defeitos de execução | Cláusula removida | A falta de prazo escrito não exclui eventual garantia prevista em lei. |
-| Multa | 10% após o início, R$ 480 | 30% em caso de desistência, R$ 1.350 | Percentual triplicado e gatilho alterado. Cobrança e validade dependem do contrato e da lei. |
-| Reajuste e extras | Preço fixo até a entrega | Extras ou troca de marca cobrados à parte | O custo final pode superar R$ 4.800. |
+### Total e entrada
+
+- V1: R$ 4.800, com entrada de R$ 2.400.
+- V2: R$ 4.500, com entrada de R$ 2.700.
+- Ponto para conferir: o total cai R$ 300, mas a entrada sobe R$ 300.
+
+### Prazo
+
+- V1: 15 dias úteis.
+- V2: 30 dias corridos.
+- Ponto para conferir: a diferença real depende da data inicial, fins de semana e feriados locais.
+
+### Garantia
+
+- V1: 12 meses para defeitos de execução.
+- V2: cláusula removida.
+- Ponto para conferir: a falta de prazo escrito não exclui eventual garantia prevista em lei.
+
+### Multa
+
+- V1: 10% após o início, R$ 480.
+- V2: 30% em caso de desistência, R$ 1.350.
+- Ponto para conferir: o percentual triplicou e o gatilho mudou. Cobrança e validade dependem do contrato e da lei.
+
+### Reajuste e extras
+
+- V1: preço fixo até a entrega.
+- V2: extras ou troca de marca cobrados à parte.
+- Ponto para conferir: o custo final pode superar R$ 4.800.
 
 O exemplo foi comparado sobre texto extraído. Diferenças omitidas pelo OCR ou presentes apenas em imagens podem passar despercebidas.
 
