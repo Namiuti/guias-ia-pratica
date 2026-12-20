@@ -1,5 +1,12 @@
 [
   {
+    "codigo": "AVATAR-007",
+    "slug": "video-ao-vivo-no-chatgpt",
+    "tema": "IA no dia a dia",
+    "subtema": "Vídeo e voz",
+    "resumo": "Use vídeo ao vivo no celular com comandos por etapas e confira avisos diretamente."
+  },
+  {
     "codigo": "AVATAR-006",
     "slug": "comparar-versoes-de-contrato",
     "tema": "IA no trabalho",
