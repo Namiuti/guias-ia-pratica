@@ -1,5 +1,12 @@
 [
   {
+    "codigo": "AVATAR-008",
+    "slug": "quadrinhos-e-audio-no-gemini-notebook",
+    "tema": "IA no dia a dia",
+    "subtema": "Aprendizagem multimodal",
+    "resumo": "Transforme fontes do Gemini Notebook em quadrinhos e áudio e revise os resultados."
+  },
+  {
     "codigo": "AVATAR-007",
     "slug": "video-ao-vivo-no-chatgpt",
     "tema": "IA no dia a dia",
@@ -33,5 +40,19 @@
     "tema": "Criação visual",
     "subtema": "Edição de imagens",
     "resumo": "Separe uma imagem em camadas e ajuste partes da composição com prompts prontos."
+  },
+  {
+    "codigo": "AVATAR-002",
+    "slug": "orquestrar-equipe-de-agentes-com-evidencias",
+    "tema": "IA no trabalho",
+    "subtema": "Equipes de agentes",
+    "resumo": "Separe extração e revisão, peça evidências e deixe como indefinidos os dados ausentes."
+  },
+  {
+    "codigo": "AVATAR-001",
+    "slug": "gpt-6-3-astra-como-testar-modo-persistente",
+    "tema": "IA no trabalho",
+    "subtema": "Testes com IA",
+    "resumo": "Teste o modo persistente com critérios de parada, resultados esperados e conferência manual."
   }
 ]
