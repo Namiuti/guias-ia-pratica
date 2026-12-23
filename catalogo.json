@@ -1,5 +1,12 @@
 [
   {
+    "codigo": "AVATAR-010",
+    "slug": "auditar-soma-ignora-celulas-excel-sheets",
+    "tema": "IA no trabalho",
+    "subtema": "Planilhas",
+    "resumo": "Identifique espaços invisíveis e números como texto que afetam somas em planilhas."
+  },
+  {
     "codigo": "AVATAR-011",
     "slug": "claude-5-6-modelos-recursos-e-migracao",
     "tema": "IA no dia a dia",
