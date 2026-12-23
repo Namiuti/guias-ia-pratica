@@ -1,5 +1,12 @@
 [
   {
+    "codigo": "AVATAR-011",
+    "slug": "claude-5-6-modelos-recursos-e-migracao",
+    "tema": "IA no dia a dia",
+    "subtema": "Modelos e recursos",
+    "resumo": "Conheça os modelos Claude 5.6, o 3D Builds e cuidados para migrar integrações."
+  },
+  {
     "codigo": "AVATAR-008",
     "slug": "quadrinhos-e-audio-no-gemini-notebook",
     "tema": "IA no dia a dia",
