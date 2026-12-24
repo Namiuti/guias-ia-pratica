@@ -384,7 +384,7 @@ details details summary:hover {
 }
 
 /* Catalog Results */
-.results { margin-top: 2.25rem; }
+.results { margin-top: 2.25rem; scroll-margin-top: 5.5rem; }
 
 .results h2 {
   display: inline-flex;
@@ -488,6 +488,87 @@ details details summary:hover {
 .card:hover .card-action {
   background: var(--charcoal);
   color: var(--lime);
+}
+
+/* Pagination */
+.pagination {
+  margin-top: 1.75rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+}
+
+.page-numbers {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.page-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+  min-width: 2.75rem;
+  min-height: 2.75rem;
+  padding: 0 0.8rem;
+  border-radius: 0.7rem;
+  border: var(--border);
+  background: var(--white);
+  color: var(--charcoal);
+  font-family: 'Space Grotesk', 'Inter', system-ui, sans-serif;
+  font-size: 0.92rem;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: var(--shadow-sm);
+  transition: transform 140ms ease, background-color 140ms ease, color 140ms ease, box-shadow 140ms ease;
+}
+
+.page-btn:hover:not(:disabled) {
+  background: var(--lavender);
+  color: var(--charcoal);
+  transform: translate(-1px, -1px);
+  box-shadow: 4px 4px 0 var(--charcoal);
+}
+
+.page-btn.is-active {
+  background: var(--lime);
+  color: var(--charcoal);
+  box-shadow: 4px 4px 0 var(--charcoal);
+}
+
+.page-btn:disabled {
+  opacity: 0.42;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+.page-ellipsis {
+  padding: 0 0.25rem;
+  font-weight: 800;
+  color: var(--muted);
+}
+
+.page-mobile-status {
+  display: none;
+  font-family: 'JetBrains Mono', ui-monospace, monospace;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--charcoal);
+  padding: 0 0.4rem;
+}
+
+.page-info {
+  width: 100%;
+  text-align: center;
+  margin-top: 0.25rem;
+  font-family: 'JetBrains Mono', ui-monospace, monospace;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--muted);
 }
 
 /* Reader (Guide Page) */
@@ -613,6 +694,9 @@ details details summary:hover {
     grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr));
     gap: 0.4rem;
   }
+  .page-numbers { display: none; }
+  .page-mobile-status { display: inline-flex; align-items: center; }
+  .page-nav span { display: none; }
 }
 
 @media (max-width: 390px) {
