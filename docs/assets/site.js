@@ -23,6 +23,11 @@ const hero = document.querySelector("#hero");
   icon.href = logoHref;
 })();
 
+// Pastas de temas recolhidas por padrão (mantém aberta só a rota do guia ativo)
+document.querySelectorAll(".folders details").forEach((details) => {
+  details.open = Boolean(details.querySelector('a[aria-current="page"]'));
+});
+
 let currentPage = getInitialPage();
 let filteredCards = [...cards];
 

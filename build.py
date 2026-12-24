@@ -90,9 +90,9 @@ def page(rows, current=None):
             for row in entries:
                 active = ' aria-current="page"' if current == row else ""
                 links.append(f'<a href="{prefix}guias/{row["slug"]}/"{active}>{escape(row["titulo"])}</a>')
-            sub_open = " open" if current in entries or not current else ""
+            sub_open = " open" if current in entries else ""
             subtrees.append(f'<details{sub_open}><summary>{escape(sub)}</summary>{"".join(links)}</details>')
-        theme_open = " open" if not current or current["tema"] == theme else ""
+        theme_open = " open" if current and current["tema"] == theme else ""
         tree.append(f'<details{theme_open}><summary>{escape(theme)}</summary>{"".join(subtrees)}</details>')
     cards = []
     for row in rows:
@@ -118,7 +118,8 @@ def page(rows, current=None):
     document_title = f"{title} — {SITE_NAME}" if current else title
     return f"""<!doctype html>
 <html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{escape(document_title)}</title><link rel="stylesheet" href="{prefix}assets/style.css">
+<title>{escape(document_title)}</title><link rel="icon" type="image/svg+xml" href="{prefix}assets/logo.svg">
+<link rel="stylesheet" href="{prefix}assets/style.css">
 <script defer src="{prefix}assets/site.js"></script></head>
 <body><a class="skip" href="#main">Ir ao conteúdo</a>
 <header class="top"><a class="brand" href="{home}"><span class="logo" aria-hidden="true">N</span> {escape(SITE_NAME)}</a><span class="top-label">Biblioteca de guias</span></header>
