@@ -1,5 +1,12 @@
 [
   {
+    "codigo": "AVATAR-012",
+    "slug": "ata-de-reuniao-com-evidencias",
+    "tema": "IA no trabalho",
+    "subtema": "Reuniões e decisões",
+    "resumo": "Organize decisões, tarefas e pendências com citações e confira os responsáveis e prazos."
+  },
+  {
     "codigo": "AVATAR-010",
     "slug": "auditar-soma-ignora-celulas-excel-sheets",
     "tema": "IA no trabalho",
