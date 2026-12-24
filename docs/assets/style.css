@@ -82,18 +82,18 @@ pre:focus-visible {
 }
 
 .logo {
-  display: grid;
-  place-items: center;
-  width: 2.4rem;
+  display: block;
+  width: 2.65rem;
+  height: 2.65rem;
   aspect-ratio: 1;
-  border-radius: 0.65rem;
-  background: var(--charcoal);
-  color: var(--lime);
-  font-family: 'Space Grotesk', system-ui, sans-serif;
-  font-weight: 700;
-  font-size: 1.15rem;
+  border-radius: 0.72rem;
+  background: var(--charcoal) url('./logo.svg') center / cover no-repeat;
+  color: transparent;
+  font-size: 0;
+  overflow: hidden;
   border: 2px solid var(--charcoal);
   box-shadow: 3px 3px 0 var(--lavender);
+  flex-shrink: 0;
 }
 
 .top-label {
@@ -129,7 +129,7 @@ pre:focus-visible {
   box-shadow: var(--shadow-md);
   padding: 1.25rem;
   position: sticky;
-  top: 5.25rem;
+  top: 5.5rem;
 }
 
 .sidebar-head {

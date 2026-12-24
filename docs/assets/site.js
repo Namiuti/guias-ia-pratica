@@ -8,6 +8,21 @@ const emptyState = document.querySelector("#empty");
 const reader = document.querySelector("#reader");
 const hero = document.querySelector("#hero");
 
+// Aplica a logo como favicon em todas as páginas
+(function applyFavicon() {
+  const styleLink = document.querySelector('link[href$="assets/style.css"]');
+  if (!styleLink) return;
+  const logoHref = styleLink.getAttribute("href").replace(/style\.css$/, "logo.svg");
+  let icon = document.querySelector('link[rel="icon"]');
+  if (!icon) {
+    icon = document.createElement("link");
+    icon.rel = "icon";
+    icon.type = "image/svg+xml";
+    document.head.appendChild(icon);
+  }
+  icon.href = logoHref;
+})();
+
 let currentPage = getInitialPage();
 let filteredCards = [...cards];
 
