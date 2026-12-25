@@ -1,5 +1,12 @@
 [
   {
+    "codigo": "AVATAR-013",
+    "slug": "gerar-audio-com-texto-no-chatgpt-e-codex",
+    "tema": "IA no dia a dia",
+    "subtema": "Áudio",
+    "resumo": "Conheça a geração de áudio por texto, exemplos de uso e limitações."
+  },
+  {
     "codigo": "AVATAR-012",
     "slug": "ata-de-reuniao-com-evidencias",
     "tema": "IA no trabalho",
