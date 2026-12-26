@@ -1,5 +1,12 @@
 [
   {
+    "codigo": "AVATAR-014",
+    "slug": "reduzir-historico-com-bloco-de-passagem-no-claude",
+    "tema": "IA no trabalho",
+    "subtema": "Uso e limites",
+    "resumo": "Reduza o histórico reenviado no Claude com um bloco de passagem curto e uso de Projetos."
+  },
+  {
     "codigo": "AVATAR-013",
     "slug": "gerar-audio-com-texto-no-chatgpt-e-codex",
     "tema": "IA no dia a dia",
