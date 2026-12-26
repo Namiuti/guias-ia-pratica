@@ -1,5 +1,12 @@
 [
   {
+    "codigo": "AVATAR-015",
+    "slug": "o-que-mudou-na-constituicao-do-claude-v2",
+    "tema": "IA no dia a dia",
+    "subtema": "Modelos e recursos",
+    "resumo": "Entenda as mudanças da Constituição v2 do Claude, limites e prompts de governança para agentes."
+  },
+  {
     "codigo": "AVATAR-014",
     "slug": "reduzir-historico-com-bloco-de-passagem-no-claude",
     "tema": "IA no trabalho",
