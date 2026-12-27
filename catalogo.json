@@ -1,5 +1,12 @@
 [
   {
+    "codigo": "AVATAR-016",
+    "slug": "hermes-agent-v1-1-novidades-limites-e-atualizacao",
+    "tema": "IA no dia a dia",
+    "subtema": "Modelos e recursos",
+    "resumo": "Conheça as novidades do Hermes Agent v1.1.0, requisitos pagos e a correção no patch v1.1.1."
+  },
+  {
     "codigo": "AVATAR-015",
     "slug": "o-que-mudou-na-constituicao-do-claude-v2",
     "tema": "IA no dia a dia",
