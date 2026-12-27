@@ -1,5 +1,12 @@
 [
   {
+    "codigo": "AVATAR-018",
+    "slug": "voxtral-3-1-transcricao-voz-limites-e-privacidade",
+    "tema": "IA no dia a dia",
+    "subtema": "Áudio",
+    "resumo": "Conheça os modelos Voxtral 3.1 para transcrição e voz, os preços da API e os cuidados com dados de áudio."
+  },
+  {
     "codigo": "AVATAR-017",
     "slug": "limpar-contatos-sem-misturar-homonimos",
     "tema": "IA no trabalho",
