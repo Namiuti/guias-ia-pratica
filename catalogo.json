@@ -1,5 +1,12 @@
 [
   {
+    "codigo": "AVATAR-017",
+    "slug": "limpar-contatos-sem-misturar-homonimos",
+    "tema": "IA no trabalho",
+    "subtema": "Documentos e planilhas",
+    "resumo": "Limpe listas de clientes com 3 travas e script Python offline sem misturar homônimos."
+  },
+  {
     "codigo": "AVATAR-016",
     "slug": "hermes-agent-v1-1-novidades-limites-e-atualizacao",
     "tema": "IA no dia a dia",
