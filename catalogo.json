@@ -1,5 +1,12 @@
 [
   {
+    "codigo": "AVATAR-021",
+    "slug": "comparar-orcamentos-com-itens-evidencias",
+    "tema": "IA no trabalho",
+    "subtema": "Orçamentos e propostas",
+    "resumo": "Compare propostas com cinco itens fixos, citações literais e tratamento explícito de lacunas."
+  },
+  {
     "codigo": "AVATAR-020",
     "slug": "tencent-hy4-1-flash-hardware-benchmarks-licenca",
     "tema": "IA no dia a dia",
