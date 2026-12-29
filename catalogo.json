@@ -1,5 +1,12 @@
 [
   {
+    "codigo": "AVATAR-022",
+    "slug": "paperclip-controles-de-execucao-para-agentes",
+    "tema": "IA no trabalho",
+    "subtema": "Agentes e automação",
+    "resumo": "Configure limites de tentativas, parada de emergência e política de cobrança no Paperclip."
+  },
+  {
     "codigo": "AVATAR-021",
     "slug": "comparar-orcamentos-com-itens-evidencias",
     "tema": "IA no trabalho",
