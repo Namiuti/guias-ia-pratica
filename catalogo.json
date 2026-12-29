@@ -1,5 +1,12 @@
 [
   {
+    "codigo": "AVATAR-024",
+    "slug": "kimi-k3-2-flash-cache-custos-e-limites",
+    "tema": "IA no trabalho",
+    "subtema": "Custos e modelos",
+    "resumo": "Entenda cache de contexto, preços, parâmetros e limites do Kimi K3.2 Flash."
+  },
+  {
     "codigo": "AVATAR-023",
     "slug": "auditar-mensagem-suspeita-com-citacoes-evidencias",
     "tema": "Segurança digital",
