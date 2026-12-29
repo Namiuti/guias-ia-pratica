@@ -1,5 +1,12 @@
 [
   {
+    "codigo": "AVATAR-023",
+    "slug": "auditar-mensagem-suspeita-com-citacoes-evidencias",
+    "tema": "Segurança digital",
+    "subtema": "Fraudes e phishing",
+    "resumo": "Analise mensagens suspeitas com quatro checagens, citações literais e verificação pelo canal oficial."
+  },
+  {
     "codigo": "AVATAR-022",
     "slug": "paperclip-controles-de-execucao-para-agentes",
     "tema": "IA no trabalho",
