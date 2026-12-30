@@ -1,5 +1,12 @@
 [
   {
+    "codigo": "AVATAR-025",
+    "slug": "auditar-fatura-cartao-com-ia-sem-expor-dados",
+    "tema": "IA no trabalho",
+    "subtema": "Finanças pessoais",
+    "resumo": "Revise lançamentos do cartão com dados anonimizados, citações e cálculos conferidos."
+  },
+  {
     "codigo": "AVATAR-024",
     "slug": "kimi-k3-2-flash-cache-custos-e-limites",
     "tema": "IA no trabalho",
