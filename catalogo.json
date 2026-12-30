@@ -1,5 +1,12 @@
 [
   {
+    "codigo": "AVATAR-026",
+    "slug": "ling-3-3-flash-hardware-benchmarks-e-limites",
+    "tema": "IA na prática",
+    "subtema": "Modelos e recursos",
+    "resumo": "Veja o que os benchmarks do Ling-3.3-flash mostram, o hardware exigido e como testar com limites claros."
+  },
+  {
     "codigo": "AVATAR-025",
     "slug": "auditar-fatura-cartao-com-ia-sem-expor-dados",
     "tema": "IA no trabalho",
