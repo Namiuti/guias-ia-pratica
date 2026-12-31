@@ -1,5 +1,12 @@
 [
   {
+    "codigo": "AVATAR-028",
+    "slug": "qwen-image-3-5-custos-consistent-edit-e-rgba",
+    "tema": "IA no dia a dia",
+    "subtema": "Criação e edição de imagens",
+    "resumo": "Compare os custos por imagem e use consistent_edit ou force_rgba sem combinar opções incompatíveis."
+  },
+  {
     "codigo": "AVATAR-027",
     "slug": "dividir-conta-com-ia-pix-exatos-sem-centavos-perdidos",
     "tema": "IA no dia a dia",
