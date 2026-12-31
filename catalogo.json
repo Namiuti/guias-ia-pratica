@@ -194,5 +194,12 @@
     "tema": "IA no trabalho",
     "subtema": "Testes com IA",
     "resumo": "Teste o modo persistente com critérios de parada, resultados esperados e conferência manual."
+  },
+  {
+    "codigo": "AVATAR-030",
+    "slug": "minicpm-o-5-5-hardware-e-limites",
+    "tema": "IA na prática",
+    "subtema": "Modelos e recursos",
+    "resumo": "Compare memória, quantização e benchmarks do MiniCPM-o 5.5 e conheça três limites para planejar a execução."
   }
 ]
