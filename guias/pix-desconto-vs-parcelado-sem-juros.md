@@ -1,18 +1,18 @@
-# Pix com desconto ou parcelamento “sem juros”? Calcule a taxa implícita
+# Pix com desconto ou parcelamento sem juros? Calcule a taxa implícita
 
-Uma parcela anunciada como “sem juros” pode embutir um custo: o preço parcelado pode ser maior que o preço no Pix. Compare as duas opções pelo valor de hoje e considere quando vence a primeira parcela.
+Uma parcela anunciada como "sem juros" pode embutir um custo: o preço parcelado pode ser maior que o preço no Pix. Compare as duas opções pelo valor de hoje e considere quando vence a primeira parcela.
 
-O exemplo abaixo usa um produto de R$ 1.200, pago em dez parcelas de R$ 120, e um rendimento líquido de 0,85% ao mês para o dinheiro que ficaria aplicado. Os números são ilustrativos; substitua-os pelos valores e condições da sua compra.
+O exemplo abaixo usa um produto de R$ 1.200,00, pago em dez parcelas de R$ 120,00, e um rendimento líquido de 0,85% ao mês para o dinheiro que ficaria aplicado. Os números são ilustrativos; substitua-os pelos valores e condições da sua compra.
 
 ## O que comparar
 
-1. **Preço no Pix:** valor pago agora, já com desconto.
-2. **Valor presente das parcelas:** desconte cada pagamento pela taxa mensal líquida que você espera obter. Uma parcela vencida em um mês vale `parcela / (1 + taxa)`. Se a primeira vence no ato, ela não é descontada.
-3. **Taxa implícita do parcelamento:** encontre a taxa mensal que faz o valor presente das parcelas ser igual ao preço no Pix. Ela permite comparar o custo do parcelamento com o rendimento que o dinheiro poderia ter.
+1. Preço no Pix: valor pago agora, já com desconto.
+2. Valor presente das parcelas: desconte cada pagamento pela taxa mensal líquida que você espera obter. Uma parcela vencida em um mês vale `parcela / (1 + taxa)`. Se a primeira vence no ato, ela não é descontada.
+3. Taxa implícita do parcelamento: encontre a taxa mensal que faz o valor presente das parcelas ser igual ao preço no Pix. Ela permite comparar o custo do parcelamento com o rendimento que o dinheiro poderia ter.
 
 Se o valor presente das parcelas for maior que o Pix, pagar no Pix deixa uma economia financeira nas condições escolhidas. Se for menor, parcelar e manter o dinheiro aplicado tem vantagem matemática nesse modelo. Uma diferença pequena pode desaparecer com impostos, taxas ou rendimento menor que o estimado.
 
-## Exemplo em Python com `Decimal`
+## Exemplo em Python com Decimal
 
 O código usa busca binária para encontrar a taxa implícita. Também calcula o valor presente do parcelamento usando a taxa líquida informada.
 
@@ -76,13 +76,11 @@ print("  equivalente anual:             ", percentual((D(1) + taxa_5) ** 12 - 1)
 
 Resultado com esses valores, arredondado para centavos e duas casas:
 
-| Cenário | Taxa implícita | Resultado usando o rendimento informado |
-| --- | ---: | ---: |
-| 10% de desconto, primeira parcela em 30 dias, rendimento de 0,85% ao mês | 1,96% a.m. (26,27% a.a.) | Pix fica R$ 65,76 melhor em valor presente |
-| 10% de desconto, primeira parcela no ato, rendimento de 0,85% ao mês | 2,42% a.m. (33,28% a.a.) | Pix fica R$ 75,49 melhor em valor presente |
-| 5% de desconto, primeira parcela em 30 dias, rendimento de 1,00% ao mês | 0,94% a.m. (11,93% a.a.) | Parcelar fica R$ 3,44 melhor em valor presente |
+- 10% de desconto (R$ 1.080,00), primeira parcela em 30 dias, rendimento de 0,85% ao mês: taxa implícita de 1,96% a.m. (26,27% a.a.); Pix fica R$ 65,76 melhor em valor presente.
+- 10% de desconto (R$ 1.080,00), primeira parcela no ato, rendimento de 0,85% ao mês: taxa implícita de 2,42% a.m. (33,28% a.a.); Pix fica R$ 75,49 melhor em valor presente.
+- 5% de desconto (R$ 1.140,00), primeira parcela em 30 dias, rendimento de 1,00% ao mês: taxa implícita de 0,94% a.m. (11,93% a.a.); parcelar fica R$ 3,44 melhor em valor presente.
 
-A taxa anual exibida é efetiva: `(1 + taxa mensal) ** 12 - 1`. Ela não é doze vezes a taxa mensal. O modelo assume períodos mensais iguais e não inclui inflação, risco de investimento, mudança de rendimento nem tarifas que não foram informadas.
+A taxa anual exibida é efetiva: `(1 + taxa mensal) ** 12 - 1`. Ela não é doze vezes a taxa mensal.
 
 ## Como usar IA sem terceirizar a conta
 
@@ -90,7 +88,9 @@ Peça à IA que organize a comparação e gere um programa em Python, mas inform
 
 Prompt copiável:
 
-> Compare o preço à vista e o parcelamento pelo valor presente. Use estes dados: preço no Pix = R$ 1.080; dez parcelas de R$ 120; primeira parcela em 30 dias; rendimento líquido esperado = 0,85% ao mês. Escreva Python com `Decimal`, mostre a taxa mensal implícita que iguala o valor presente das parcelas ao Pix e a taxa efetiva anual. Explique cada premissa e não arredonde antes do resultado final.
+```text
+Compare o preço à vista e o parcelamento pelo valor presente. Use estes dados: preço no Pix = R$ 1.080; dez parcelas de R$ 120; primeira parcela em 30 dias; rendimento líquido esperado = 0,85% ao mês. Escreva Python com Decimal, mostre a taxa mensal implícita que iguala o valor presente das parcelas ao Pix e a taxa efetiva anual. Explique cada premissa e não arredonde antes do resultado final.
+```
 
 ## Antes de decidir
 
@@ -99,9 +99,8 @@ Prompt copiável:
 - Preserve a reserva de emergência. Uma vantagem matemática não compensa ficar sem dinheiro para despesas necessárias.
 - Trate a taxa implícita como comparação financeira, não como recomendação de crédito.
 
+## Fontes oficiais
 
-## Fontes
-
-- [Calculadora do Cidadão: financiamento com prestações fixas](https://www.bcb.gov.br/estabilidadefinanceira/calculadoracidadao)
-- [Banco Central: Pix](https://www.bcb.gov.br/meiosdepagamento/pix)
-- [Python: módulo `decimal`](https://docs.python.org/3/library/decimal.html)
+- [Calculadora do Cidadão — Banco Central do Brasil](https://www.bcb.gov.br/estabilidadefinanceira/calculadoracidadao)
+- [Pix — Banco Central do Brasil](https://www.bcb.gov.br/meiosdepagamento/pix)
+- [Módulo decimal — documentação Python 3](https://docs.python.org/3/library/decimal.html)

@@ -3,8 +3,8 @@
     "codigo": "AVATAR-029",
     "slug": "pix-desconto-vs-parcelado-sem-juros",
     "tema": "IA no dia a dia",
-    "subtema": "Finanças pessoais",
-    "resumo": "Compare Pix e parcelamento pelo valor presente e estime a taxa implícita com Python e Decimal."
+    "subtema": "Finanças e organização",
+    "resumo": "Compare Pix com desconto e parcelado sem juros pela taxa implícita real, usando IA e Python com Decimal."
   },
   {
     "codigo": "AVATAR-028",
