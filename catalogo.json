@@ -1,5 +1,12 @@
 [
   {
+    "codigo": "AVATAR-029",
+    "slug": "pix-desconto-vs-parcelado-sem-juros",
+    "tema": "IA no dia a dia",
+    "subtema": "Finanças pessoais",
+    "resumo": "Compare Pix e parcelamento pelo valor presente e estime a taxa implícita com Python e Decimal."
+  },
+  {
     "codigo": "AVATAR-028",
     "slug": "qwen-image-3-5-custos-consistent-edit-e-rgba",
     "tema": "IA no dia a dia",
