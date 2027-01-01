@@ -14,7 +14,7 @@ Se o valor presente das parcelas for maior que o Pix, pagar no Pix deixa uma eco
 
 ## Exemplo em Python com Decimal
 
-O código usa busca binária para encontrar a taxa implícita. Também calcula o valor presente do parcelamento usando a taxa líquida informada.
+O código usa busca binária para encontrar a taxa implícita. Também calcula o valor presente do parcelamento usando a taxa líquida informada. A taxa só é retornada quando há uma solução finita; fluxo constante ou preço fora do intervalo possível gera `ValueError`.
 
 ```python
 from decimal import Decimal, getcontext
@@ -32,12 +32,25 @@ def valor_presente(parcela, quantidade, taxa_mensal, primeira_no_ato=False):
 
 
 def taxa_implicita(preco_pix, parcela, quantidade, primeira_no_ato=False):
-    """Taxa mensal que iguala o valor presente das parcelas ao preço no Pix."""
-    baixo, alto = D("-0.99"), D("10")
+    """Taxa não negativa que iguala o valor presente ao preço no Pix."""
+    if quantidade < 1 or parcela <= 0 or preco_pix <= 0:
+        raise ValueError("Use valores positivos e pelo menos uma parcela.")
+    vp_zero = parcela * quantidade
+    limite_inferior = parcela if primeira_no_ato else D("0")
+    if primeira_no_ato and quantidade == 1:
+        raise ValueError("Fluxo constante: a taxa não pode ser identificada.")
+    if preco_pix <= limite_inferior:
+        raise ValueError("Não existe taxa finita não negativa para esse preço.")
+    if preco_pix > vp_zero:
+        raise ValueError("O preço supera o valor presente das parcelas a 0%. ")
+    if preco_pix == vp_zero:
+        return D("0")
+    baixo, alto = D("0"), D("1")
+    while valor_presente(parcela, quantidade, alto, primeira_no_ato) > preco_pix:
+        alto *= 2
     for _ in range(300):
         meio = (baixo + alto) / 2
-        vp = valor_presente(parcela, quantidade, meio, primeira_no_ato)
-        if vp > preco_pix:
+        if valor_presente(parcela, quantidade, meio, primeira_no_ato) > preco_pix:
             baixo = meio
         else:
             alto = meio
@@ -72,6 +85,16 @@ print("\nPix com 5% de desconto; primeira em 30 dias")
 print("  vantagem do parcelamento hoje: R$", f"{pix_5 - vp_5:.2f}")
 print("  taxa implícita:                ", percentual(taxa_5), "ao mês")
 print("  equivalente anual:             ", percentual((D(1) + taxa_5) ** 12 - 1))
+
+# Casos sem raiz finita ou sem taxa identificável devem falhar explicitamente.
+for args in [(D("120"), D("120"), 10, True), (D("1200"), D("120"), 1, True)]:
+    try:
+        taxa_implicita(*args)
+    except ValueError:
+        pass
+    else:
+        raise AssertionError(f"Esperava ValueError para {args}")
+assert taxa_implicita(D("1200"), D("120"), 10) == 0
 ```
 
 Resultado com esses valores, arredondado para centavos e duas casas:
